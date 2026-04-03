@@ -1,0 +1,57 @@
+[
+  {
+    "id": "minimal-001",
+    "slug": "minimal-001",
+    "name": "Minimal",
+    "thumbnail_url": "/banners/images/minimal-001-thumb.jpg",
+    "height_percent": 10,
+    "design_json_path": "/banners/data/minimal-001.json",
+    "sort_order": 1,
+    "is_active": true,
+    "description": "Simple name only, centered layout"
+  },
+  {
+    "id": "standard-001",
+    "slug": "standard-001",
+    "name": "Standard",
+    "thumbnail_url": "/banners/images/standard-001-thumb.jpg",
+    "height_percent": 20,
+    "design_json_path": "/banners/data/standard-001.json",
+    "sort_order": 2,
+    "is_active": true,
+    "description": "Photo left, name and designation right"
+  },
+  {
+    "id": "bold-001",
+    "slug": "bold-001",
+    "name": "Bold",
+    "thumbnail_url": "/banners/images/bold-001-thumb.jpg",
+    "height_percent": 30,
+    "design_json_path": "/banners/data/bold-001.json",
+    "sort_order": 3,
+    "is_active": true,
+    "description": "Large centered photo, name, designation and phone"
+  },
+  {
+    "id": "business-001",
+    "slug": "business-001",
+    "name": "Business",
+    "thumbnail_url": "/banners/images/business-001-thumb.jpg",
+    "height_percent": 20,
+    "design_json_path": "/banners/data/business-001.json",
+    "sort_order": 4,
+    "is_active": true,
+    "description": "Logo left, company name and contact right"
+  },
+  {
+    "id": "full-001",
+    "slug": "full-001",
+    "name": "Full Details",
+    "thumbnail_url": "/banners/images/full-001-thumb.jpg",
+    "height_percent": 40,
+    "design_json_path": "/banners/data/full-001.json",
+    "sort_order": 5,
+    "is_active": true,
+    "description": "Two-column layout with photo, all details and logo"
+  }
+]

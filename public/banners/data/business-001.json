@@ -1,0 +1,77 @@
+{
+  "id": "business-001",
+  "slug": "business-001",
+  "name": "Business",
+  "height_percent": 20,
+  "description": "Logo left, company name and contact right",
+  "thumbnail_url": "/banners/images/business-001-thumb.jpg",
+  "design_json": {
+    "type": "business",
+    "layout": {
+      "type": "horizontal",
+      "padding": 20,
+      "gap": 25
+    },
+    "elements": [
+      {
+        "id": "logo",
+        "type": "image",
+        "source": "{{profile.logo}}",
+        "position": { "x": 30, "y": "center" },
+        "size": { "width": 100, "height": 100 },
+        "style": {
+          "borderRadius": "12px",
+          "border": "2px solid rgba(255,255,255,0.3)"
+        },
+        "fallback": {
+          "type": "icon",
+          "icon": "building",
+          "backgroundColor": "rgba(255,255,255,0.2)",
+          "color": "white"
+        }
+      },
+      {
+        "id": "company_name",
+        "type": "text",
+        "source": "{{profile.company}}",
+        "position": { "x": 160, "y": "center-15" },
+        "style": {
+          "fontSize": 32,
+          "fontWeight": "600",
+          "color": "white",
+          "fontFamily": "Inter"
+        }
+      },
+      {
+        "id": "contact_person",
+        "type": "text",
+        "source": "{{profile.name}}",
+        "position": { "x": 160, "y": "center+15" },
+        "style": {
+          "fontSize": 22,
+          "fontWeight": "400",
+          "color": "rgba(255,255,255,0.8)",
+          "fontFamily": "Inter"
+        }
+      },
+      {
+        "id": "phone",
+        "type": "text",
+        "source": "{{profile.phone}}",
+        "position": { "x": 160, "y": "center+45" },
+        "style": {
+          "fontSize": 20,
+          "fontWeight": "400",
+          "color": "rgba(255,255,255,0.7)",
+          "fontFamily": "Inter"
+        },
+        "optional": true
+      }
+    ],
+    "background": {
+      "type": "gradient",
+      "gradient": "{{theme.gradient}}",
+      "opacity": 0.85
+    }
+  }
+}

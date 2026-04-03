@@ -1,0 +1,121 @@
+{
+  "id": "full-001",
+  "slug": "full-001",
+  "name": "Full",
+  "height_percent": 40,
+  "description": "Two-column layout with photo, all details and logo",
+  "thumbnail_url": "/banners/images/full-001-thumb.jpg",
+  "design_json": {
+    "type": "full",
+    "layout": {
+      "type": "two-column",
+      "padding": 30,
+      "gap": 30
+    },
+    "elements": [
+      {
+        "id": "photo",
+        "type": "image",
+        "source": "{{profile.photo}}",
+        "position": { "x": 50, "y": 50 },
+        "size": { "width": 150, "height": 150 },
+        "style": {
+          "borderRadius": "50%",
+          "border": "4px solid white"
+        },
+        "fallback": {
+          "type": "avatar",
+          "initials": "{{profile.initials}}",
+          "backgroundColor": "rgba(255,255,255,0.2)"
+        }
+      },
+      {
+        "id": "name",
+        "type": "text",
+        "source": "{{profile.name}}",
+        "position": { "x": 250, "y": 70 },
+        "style": {
+          "fontSize": 38,
+          "fontWeight": "700",
+          "color": "white",
+          "fontFamily": "Inter"
+        }
+      },
+      {
+        "id": "designation",
+        "type": "text",
+        "source": "{{profile.designation}}",
+        "position": { "x": 250, "y": 115 },
+        "style": {
+          "fontSize": 28,
+          "fontWeight": "500",
+          "color": "rgba(255,255,255,0.9)",
+          "fontFamily": "Inter"
+        },
+        "optional": true
+      },
+      {
+        "id": "company_name",
+        "type": "text",
+        "source": "{{profile.company}}",
+        "position": { "x": 250, "y": 155 },
+        "style": {
+          "fontSize": 26,
+          "fontWeight": "500",
+          "color": "rgba(255,255,255,0.8)",
+          "fontFamily": "Inter"
+        },
+        "optional": true
+      },
+      {
+        "id": "phone",
+        "type": "text",
+        "source": "{{profile.phone}}",
+        "position": { "x": 50, "y": 240 },
+        "style": {
+          "fontSize": 24,
+          "fontWeight": "400",
+          "color": "rgba(255,255,255,0.8)",
+          "fontFamily": "Inter"
+        },
+        "optional": true
+      },
+      {
+        "id": "city",
+        "type": "text",
+        "source": "{{profile.city}}",
+        "position": { "x": 50, "y": 275 },
+        "style": {
+          "fontSize": 22,
+          "fontWeight": "400",
+          "color": "rgba(255,255,255,0.7)",
+          "fontFamily": "Inter"
+        },
+        "optional": true
+      },
+      {
+        "id": "logo",
+        "type": "image",
+        "source": "{{profile.logo}}",
+        "position": { "x": 650, "y": 140 },
+        "size": { "width": 120, "height": 120 },
+        "style": {
+          "borderRadius": "12px",
+          "border": "2px solid rgba(255,255,255,0.3)"
+        },
+        "fallback": {
+          "type": "icon",
+          "icon": "building",
+          "backgroundColor": "rgba(255,255,255,0.2)",
+          "color": "white"
+        },
+        "optional": true
+      }
+    ],
+    "background": {
+      "type": "gradient",
+      "gradient": "{{theme.gradient}}",
+      "opacity": 0.9
+    }
+  }
+}

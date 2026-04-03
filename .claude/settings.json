@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Execute",
+      "WebSearch"
+    ]
+  },
+  "model": "claude-sonnet-4-20250514",
+  "autoApprove": true,
+  "maxTokens": 16000
+}

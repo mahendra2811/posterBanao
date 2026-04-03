@@ -1,0 +1,122 @@
+{
+  "id": "hanuman-jayanti-001",
+  "version": 1,
+  "metadata": {
+    "category": "hindu_festival",
+    "religion": "hindu",
+    "event": "hanuman_jayanti",
+    "eventDate": "2026-04-02",
+    "title": {
+      "hi": "हनुमान जयंती",
+      "en": "Hanuman Jayanti"
+    },
+    "tags": ["hanuman", "hindu", "festival", "jayanti", "devotional"]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "backgroundColor": "#FF6B00",
+    "supportedFormats": ["jpeg", "png"]
+  },
+  "assets": {
+    "background": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1080&h=1920&fit=crop&crop=center"
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "image",
+      "src": "@assets/background",
+      "position": { "x": 0, "y": 0 },
+      "size": { "width": 1080, "height": 1920 },
+      "zIndex": 0,
+      "locked": true
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "content": {
+        "hi": "हनुमान जयंती",
+        "en": "Hanuman Jayanti"
+      },
+      "position": { "x": 540, "y": 200 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 72,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "shadow": { "color": "#000000", "blur": 4, "offsetX": 2, "offsetY": 2 }
+      },
+      "zIndex": 5,
+      "locked": true
+    },
+    {
+      "id": "greeting",
+      "type": "text",
+      "content": {
+        "hi": "हनुमान जयंती की हार्दिक शुभकामनाएं",
+        "en": "Warm wishes on Hanuman Jayanti"
+      },
+      "position": { "x": 540, "y": 800 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 36,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "maxWidth": 800,
+        "shadow": { "color": "#000000", "blur": 3, "offsetX": 1, "offsetY": 1 }
+      },
+      "zIndex": 10,
+      "editable": true,
+      "userEditable": true
+    },
+    {
+      "id": "user_photo",
+      "type": "image",
+      "src": "{{profile.photo}}",
+      "position": { "x": 90, "y": 1320 },
+      "size": { "width": 120, "height": 120 },
+      "frame": {
+        "type": "circle",
+        "border": { "width": 4, "color": "#FFFFFF" }
+      },
+      "zIndex": 15,
+      "allowReposition": true,
+      "allowZoom": true,
+      "optional": true
+    },
+    {
+      "id": "user_name",
+      "type": "text",
+      "content": "{{profile.name}}",
+      "position": { "x": 240, "y": 1350 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 32,
+        "color": "#FFFFFF",
+        "textAlign": "left"
+      },
+      "zIndex": 16,
+      "editable": true
+    },
+    {
+      "id": "user_designation",
+      "type": "text",
+      "content": "{{profile.designation}}",
+      "position": { "x": 240, "y": 1400 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 24,
+        "color": "#FCDBB0",
+        "textAlign": "left"
+      },
+      "zIndex": 17,
+      "editable": true,
+      "optional": true
+    }
+  ],
+  "bannerArea": {
+    "y": 1580,
+    "height": 340
+  }
+}

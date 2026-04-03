@@ -1,0 +1,139 @@
+{
+  "id": "business-sale-001",
+  "version": 1,
+  "metadata": {
+    "category": "business",
+    "religion": "universal",
+    "event": "sale_promotion",
+    "eventDate": null,
+    "title": {
+      "hi": "बिजनेस सेल",
+      "en": "Business Sale"
+    },
+    "tags": ["business", "sale", "offer", "promotion", "discount", "shopping"]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "backgroundColor": "#16A34A",
+    "supportedFormats": ["jpeg", "png"]
+  },
+  "assets": {
+    "background": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1080&h=1920&fit=crop&crop=center"
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "image",
+      "src": "@assets/background",
+      "position": { "x": 0, "y": 0 },
+      "size": { "width": 1080, "height": 1920 },
+      "zIndex": 0,
+      "locked": true
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "content": {
+        "hi": "बंपर सेल",
+        "en": "BIG SALE"
+      },
+      "position": { "x": 540, "y": 250 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 88,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "shadow": { "color": "#000000", "blur": 6, "offsetX": 4, "offsetY": 4 }
+      },
+      "zIndex": 5,
+      "locked": true
+    },
+    {
+      "id": "offer",
+      "type": "text",
+      "content": {
+        "hi": "50% तक की छूट",
+        "en": "UP TO 50% OFF"
+      },
+      "position": { "x": 540, "y": 380 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 56,
+        "color": "#FFFF00",
+        "textAlign": "center",
+        "shadow": { "color": "#000000", "blur": 4, "offsetX": 2, "offsetY": 2 }
+      },
+      "zIndex": 6,
+      "locked": true
+    },
+    {
+      "id": "greeting",
+      "type": "text",
+      "content": {
+        "hi": "आज ही आएं और फायदा उठाएं",
+        "en": "Visit today and grab the deals"
+      },
+      "position": { "x": 540, "y": 800 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 36,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "maxWidth": 800,
+        "shadow": { "color": "#000000", "blur": 3, "offsetX": 2, "offsetY": 2 }
+      },
+      "zIndex": 10,
+      "editable": true,
+      "userEditable": true
+    },
+    {
+      "id": "company_logo",
+      "type": "image",
+      "src": "{{profile.logo}}",
+      "position": { "x": 90, "y": 1300 },
+      "size": { "width": 120, "height": 120 },
+      "frame": {
+        "type": "rounded"
+      },
+      "zIndex": 15,
+      "allowReposition": true,
+      "allowZoom": true,
+      "optional": true
+    },
+    {
+      "id": "company_name",
+      "type": "text",
+      "content": "{{profile.company}}",
+      "position": { "x": 240, "y": 1340 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 36,
+        "color": "#FFFFFF",
+        "textAlign": "left"
+      },
+      "zIndex": 16,
+      "editable": true
+    },
+    {
+      "id": "contact_phone",
+      "type": "text",
+      "content": "{{profile.phone}}",
+      "position": { "x": 240, "y": 1390 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 28,
+        "color": "#4ADE80",
+        "textAlign": "left"
+      },
+      "zIndex": 17,
+      "editable": true,
+      "optional": true
+    }
+  ],
+  "bannerArea": {
+    "y": 1580,
+    "height": 340
+  }
+}

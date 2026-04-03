@@ -1,0 +1,122 @@
+{
+  "id": "good-morning-001",
+  "version": 1,
+  "metadata": {
+    "category": "daily_greeting",
+    "religion": "universal",
+    "event": "good_morning",
+    "eventDate": null,
+    "title": {
+      "hi": "सुप्रभात",
+      "en": "Good Morning"
+    },
+    "tags": ["morning", "greeting", "sunrise", "daily", "motivational"]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "backgroundColor": "#F59E0B",
+    "supportedFormats": ["jpeg", "png"]
+  },
+  "assets": {
+    "background": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1080&h=1920&fit=crop&crop=center"
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "image",
+      "src": "@assets/background",
+      "position": { "x": 0, "y": 0 },
+      "size": { "width": 1080, "height": 1920 },
+      "zIndex": 0,
+      "locked": true
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "content": {
+        "hi": "सुप्रभात",
+        "en": "Good Morning"
+      },
+      "position": { "x": 540, "y": 300 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 84,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "shadow": { "color": "#000000", "blur": 6, "offsetX": 3, "offsetY": 3 }
+      },
+      "zIndex": 5,
+      "locked": true
+    },
+    {
+      "id": "greeting",
+      "type": "text",
+      "content": {
+        "hi": "आपका दिन मंगलमय हो",
+        "en": "Have a wonderful day ahead"
+      },
+      "position": { "x": 540, "y": 700 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 40,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "maxWidth": 900,
+        "shadow": { "color": "#000000", "blur": 4, "offsetX": 2, "offsetY": 2 }
+      },
+      "zIndex": 10,
+      "editable": true,
+      "userEditable": true
+    },
+    {
+      "id": "user_photo",
+      "type": "image",
+      "src": "{{profile.photo}}",
+      "position": { "x": 90, "y": 1300 },
+      "size": { "width": 140, "height": 140 },
+      "frame": {
+        "type": "circle",
+        "border": { "width": 6, "color": "#FFFFFF" }
+      },
+      "zIndex": 15,
+      "allowReposition": true,
+      "allowZoom": true,
+      "optional": true
+    },
+    {
+      "id": "user_name",
+      "type": "text",
+      "content": "{{profile.name}}",
+      "position": { "x": 260, "y": 1340 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 36,
+        "color": "#FFFFFF",
+        "textAlign": "left"
+      },
+      "zIndex": 16,
+      "editable": true
+    },
+    {
+      "id": "user_designation",
+      "type": "text",
+      "content": "{{profile.designation}}",
+      "position": { "x": 260, "y": 1390 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 28,
+        "color": "#F5D76E",
+        "textAlign": "left"
+      },
+      "zIndex": 17,
+      "editable": true,
+      "optional": true
+    }
+  ],
+  "bannerArea": {
+    "y": 1580,
+    "height": 340
+  }
+}

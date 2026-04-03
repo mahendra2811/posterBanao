@@ -1,0 +1,123 @@
+{
+  "id": "motivational-001",
+  "version": 1,
+  "metadata": {
+    "category": "motivational",
+    "religion": "universal",
+    "event": "inspiration",
+    "eventDate": null,
+    "title": {
+      "hi": "प्रेरणादायक विचार",
+      "en": "Motivational Quote"
+    },
+    "tags": ["motivation", "inspiration", "success", "quotes", "positivity"]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1080,
+    "orientation": "square",
+    "backgroundColor": "#7C3AED",
+    "supportedFormats": ["jpeg", "png"]
+  },
+  "assets": {
+    "background": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1080&h=1080&fit=crop&crop=center"
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "image",
+      "src": "@assets/background",
+      "position": { "x": 0, "y": 0 },
+      "size": { "width": 1080, "height": 1080 },
+      "zIndex": 0,
+      "locked": true
+    },
+    {
+      "id": "quote",
+      "type": "text",
+      "content": {
+        "hi": "सफलता का रहस्य है कि आप कभी हार न मानें",
+        "en": "The secret of success is never giving up"
+      },
+      "position": { "x": 540, "y": 350 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 58,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "maxWidth": 900,
+        "shadow": { "color": "#000000", "blur": 5, "offsetX": 3, "offsetY": 3 }
+      },
+      "zIndex": 5,
+      "locked": true
+    },
+    {
+      "id": "greeting",
+      "type": "text",
+      "content": {
+        "hi": "आगे बढ़ते रहें, सफलता आपका इंतजार कर रही है",
+        "en": "Keep moving forward, success awaits you"
+      },
+      "position": { "x": 540, "y": 520 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 32,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "maxWidth": 800,
+        "shadow": { "color": "#000000", "blur": 3, "offsetX": 2, "offsetY": 2 }
+      },
+      "zIndex": 10,
+      "editable": true,
+      "userEditable": true
+    },
+    {
+      "id": "user_photo",
+      "type": "image",
+      "src": "{{profile.photo}}",
+      "position": { "x": 90, "y": 780 },
+      "size": { "width": 100, "height": 100 },
+      "frame": {
+        "type": "circle",
+        "border": { "width": 4, "color": "#FFFFFF" }
+      },
+      "zIndex": 15,
+      "allowReposition": true,
+      "allowZoom": true,
+      "optional": true
+    },
+    {
+      "id": "user_name",
+      "type": "text",
+      "content": "{{profile.name}}",
+      "position": { "x": 220, "y": 810 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 30,
+        "color": "#FFFFFF",
+        "textAlign": "left"
+      },
+      "zIndex": 16,
+      "editable": true
+    },
+    {
+      "id": "user_designation",
+      "type": "text",
+      "content": "{{profile.designation}}",
+      "position": { "x": 220, "y": 850 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 22,
+        "color": "#C4B5FD",
+        "textAlign": "left"
+      },
+      "zIndex": 17,
+      "editable": true,
+      "optional": true
+    }
+  ],
+  "bannerArea": {
+    "y": 920,
+    "height": 160
+  }
+}

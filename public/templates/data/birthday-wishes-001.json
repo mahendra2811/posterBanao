@@ -1,0 +1,122 @@
+{
+  "id": "birthday-wishes-001",
+  "version": 1,
+  "metadata": {
+    "category": "birthday",
+    "religion": "universal",
+    "event": "birthday",
+    "eventDate": null,
+    "title": {
+      "hi": "जन्मदिन की शुभकामनाएं",
+      "en": "Birthday Wishes"
+    },
+    "tags": ["birthday", "celebration", "wishes", "party", "anniversary"]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1080,
+    "orientation": "square",
+    "backgroundColor": "#DC2626",
+    "supportedFormats": ["jpeg", "png"]
+  },
+  "assets": {
+    "background": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=1080&h=1080&fit=crop&crop=center"
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "image",
+      "src": "@assets/background",
+      "position": { "x": 0, "y": 0 },
+      "size": { "width": 1080, "height": 1080 },
+      "zIndex": 0,
+      "locked": true
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "content": {
+        "hi": "जन्मदिन मुबारक",
+        "en": "Happy Birthday"
+      },
+      "position": { "x": 540, "y": 200 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 68,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "shadow": { "color": "#000000", "blur": 5, "offsetX": 3, "offsetY": 3 }
+      },
+      "zIndex": 5,
+      "locked": true
+    },
+    {
+      "id": "greeting",
+      "type": "text",
+      "content": {
+        "hi": "आपका यह दिन खुशियों से भरा हो",
+        "en": "May your day be filled with happiness"
+      },
+      "position": { "x": 540, "y": 450 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 32,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "maxWidth": 800,
+        "shadow": { "color": "#000000", "blur": 3, "offsetX": 2, "offsetY": 2 }
+      },
+      "zIndex": 10,
+      "editable": true,
+      "userEditable": true
+    },
+    {
+      "id": "user_photo",
+      "type": "image",
+      "src": "{{profile.photo}}",
+      "position": { "x": 90, "y": 760 },
+      "size": { "width": 100, "height": 100 },
+      "frame": {
+        "type": "circle",
+        "border": { "width": 4, "color": "#FFFFFF" }
+      },
+      "zIndex": 15,
+      "allowReposition": true,
+      "allowZoom": true,
+      "optional": true
+    },
+    {
+      "id": "user_name",
+      "type": "text",
+      "content": "{{profile.name}}",
+      "position": { "x": 220, "y": 790 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 30,
+        "color": "#FFFFFF",
+        "textAlign": "left"
+      },
+      "zIndex": 16,
+      "editable": true
+    },
+    {
+      "id": "user_designation",
+      "type": "text",
+      "content": "{{profile.designation}}",
+      "position": { "x": 220, "y": 830 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 22,
+        "color": "#F87171",
+        "textAlign": "left"
+      },
+      "zIndex": 17,
+      "editable": true,
+      "optional": true
+    }
+  ],
+  "bannerArea": {
+    "y": 900,
+    "height": 180
+  }
+}

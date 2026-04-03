@@ -1,0 +1,122 @@
+{
+  "id": "eid-mubarak-001",
+  "version": 1,
+  "metadata": {
+    "category": "muslim_festival",
+    "religion": "muslim",
+    "event": "eid_ul_fitr",
+    "eventDate": "2026-05-04",
+    "title": {
+      "hi": "ईद मुबारक",
+      "en": "Eid Mubarak"
+    },
+    "tags": ["eid", "muslim", "festival", "celebration", "mubarak"]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "backgroundColor": "#16A34A",
+    "supportedFormats": ["jpeg", "png"]
+  },
+  "assets": {
+    "background": "https://images.unsplash.com/photo-1542266785-8b4bcf96ed50?w=1080&h=1920&fit=crop&crop=center"
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "image",
+      "src": "@assets/background",
+      "position": { "x": 0, "y": 0 },
+      "size": { "width": 1080, "height": 1920 },
+      "zIndex": 0,
+      "locked": true
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "content": {
+        "hi": "ईद मुबारक",
+        "en": "Eid Mubarak"
+      },
+      "position": { "x": 540, "y": 280 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 82,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "shadow": { "color": "#000000", "blur": 6, "offsetX": 4, "offsetY": 4 }
+      },
+      "zIndex": 5,
+      "locked": true
+    },
+    {
+      "id": "greeting",
+      "type": "text",
+      "content": {
+        "hi": "ईद की मुबारकबाद और दुआएं",
+        "en": "Eid wishes and blessings"
+      },
+      "position": { "x": 540, "y": 780 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 42,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "maxWidth": 850,
+        "shadow": { "color": "#000000", "blur": 4, "offsetX": 2, "offsetY": 2 }
+      },
+      "zIndex": 10,
+      "editable": true,
+      "userEditable": true
+    },
+    {
+      "id": "user_photo",
+      "type": "image",
+      "src": "{{profile.photo}}",
+      "position": { "x": 90, "y": 1300 },
+      "size": { "width": 130, "height": 130 },
+      "frame": {
+        "type": "circle",
+        "border": { "width": 5, "color": "#FFFFFF" }
+      },
+      "zIndex": 15,
+      "allowReposition": true,
+      "allowZoom": true,
+      "optional": true
+    },
+    {
+      "id": "user_name",
+      "type": "text",
+      "content": "{{profile.name}}",
+      "position": { "x": 250, "y": 1340 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 34,
+        "color": "#FFFFFF",
+        "textAlign": "left"
+      },
+      "zIndex": 16,
+      "editable": true
+    },
+    {
+      "id": "user_designation",
+      "type": "text",
+      "content": "{{profile.designation}}",
+      "position": { "x": 250, "y": 1385 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 26,
+        "color": "#4ADE80",
+        "textAlign": "left"
+      },
+      "zIndex": 17,
+      "editable": true,
+      "optional": true
+    }
+  ],
+  "bannerArea": {
+    "y": 1580,
+    "height": 340
+  }
+}

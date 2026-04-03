@@ -1,0 +1,122 @@
+{
+  "id": "independence-day-001",
+  "version": 1,
+  "metadata": {
+    "category": "national_day",
+    "religion": "universal",
+    "event": "independence_day",
+    "eventDate": "2026-08-15",
+    "title": {
+      "hi": "स्वतंत्रता दिवस",
+      "en": "Independence Day"
+    },
+    "tags": ["independence", "national", "india", "freedom", "patriotic"]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "backgroundColor": "#FF6600",
+    "supportedFormats": ["jpeg", "png"]
+  },
+  "assets": {
+    "background": "https://images.unsplash.com/photo-1605036355855-2d4e82d8bd8b?w=1080&h=1920&fit=crop&crop=center"
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "image",
+      "src": "@assets/background",
+      "position": { "x": 0, "y": 0 },
+      "size": { "width": 1080, "height": 1920 },
+      "zIndex": 0,
+      "locked": true
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "content": {
+        "hi": "स्वतंत्रता दिवस",
+        "en": "Independence Day"
+      },
+      "position": { "x": 540, "y": 300 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 76,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "shadow": { "color": "#000000", "blur": 5, "offsetX": 3, "offsetY": 3 }
+      },
+      "zIndex": 5,
+      "locked": true
+    },
+    {
+      "id": "greeting",
+      "type": "text",
+      "content": {
+        "hi": "स्वतंत्रता दिवस की हार्दिक शुभकामनाएं",
+        "en": "Warm wishes on Independence Day"
+      },
+      "position": { "x": 540, "y": 800 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 40,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "maxWidth": 900,
+        "shadow": { "color": "#000000", "blur": 4, "offsetX": 2, "offsetY": 2 }
+      },
+      "zIndex": 10,
+      "editable": true,
+      "userEditable": true
+    },
+    {
+      "id": "user_photo",
+      "type": "image",
+      "src": "{{profile.photo}}",
+      "position": { "x": 90, "y": 1300 },
+      "size": { "width": 130, "height": 130 },
+      "frame": {
+        "type": "circle",
+        "border": { "width": 5, "color": "#FFFFFF" }
+      },
+      "zIndex": 15,
+      "allowReposition": true,
+      "allowZoom": true,
+      "optional": true
+    },
+    {
+      "id": "user_name",
+      "type": "text",
+      "content": "{{profile.name}}",
+      "position": { "x": 250, "y": 1340 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 34,
+        "color": "#FFFFFF",
+        "textAlign": "left"
+      },
+      "zIndex": 16,
+      "editable": true
+    },
+    {
+      "id": "user_designation",
+      "type": "text",
+      "content": "{{profile.designation}}",
+      "position": { "x": 250, "y": 1385 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 26,
+        "color": "#FF9A44",
+        "textAlign": "left"
+      },
+      "zIndex": 17,
+      "editable": true,
+      "optional": true
+    }
+  ],
+  "bannerArea": {
+    "y": 1580,
+    "height": 340
+  }
+}

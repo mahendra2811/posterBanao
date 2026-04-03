@@ -1,0 +1,122 @@
+{
+  "id": "political-leader-001",
+  "version": 1,
+  "metadata": {
+    "category": "political",
+    "religion": "universal",
+    "event": "general_political",
+    "eventDate": null,
+    "title": {
+      "hi": "राजनीतिक संदेश",
+      "en": "Political Message"
+    },
+    "tags": ["political", "leader", "message", "community", "service"]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "backgroundColor": "#1E6FD9",
+    "supportedFormats": ["jpeg", "png"]
+  },
+  "assets": {
+    "background": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1080&h=1920&fit=crop&crop=center"
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "image",
+      "src": "@assets/background",
+      "position": { "x": 0, "y": 0 },
+      "size": { "width": 1080, "height": 1920 },
+      "zIndex": 0,
+      "locked": true
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "content": {
+        "hi": "जनसेवा हमारा धर्म",
+        "en": "Serving People is Our Duty"
+      },
+      "position": { "x": 540, "y": 350 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 68,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "shadow": { "color": "#000000", "blur": 6, "offsetX": 4, "offsetY": 4 }
+      },
+      "zIndex": 5,
+      "locked": true
+    },
+    {
+      "id": "greeting",
+      "type": "text",
+      "content": {
+        "hi": "आपकी सेवा में सदैव तत्पर",
+        "en": "Always ready to serve you"
+      },
+      "position": { "x": 540, "y": 750 },
+      "style": {
+        "fontFamily": "Noto Sans Devanagari",
+        "fontSize": 38,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "maxWidth": 850,
+        "shadow": { "color": "#000000", "blur": 4, "offsetX": 2, "offsetY": 2 }
+      },
+      "zIndex": 10,
+      "editable": true,
+      "userEditable": true
+    },
+    {
+      "id": "user_photo",
+      "type": "image",
+      "src": "{{profile.photo}}",
+      "position": { "x": 90, "y": 1280 },
+      "size": { "width": 150, "height": 150 },
+      "frame": {
+        "type": "circle",
+        "border": { "width": 6, "color": "#FFFFFF" }
+      },
+      "zIndex": 15,
+      "allowReposition": true,
+      "allowZoom": true,
+      "optional": true
+    },
+    {
+      "id": "user_name",
+      "type": "text",
+      "content": "{{profile.name}}",
+      "position": { "x": 270, "y": 1330 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 38,
+        "color": "#FFFFFF",
+        "textAlign": "left"
+      },
+      "zIndex": 16,
+      "editable": true
+    },
+    {
+      "id": "user_designation",
+      "type": "text",
+      "content": "{{profile.designation}}",
+      "position": { "x": 270, "y": 1380 },
+      "style": {
+        "fontFamily": "Inter",
+        "fontSize": 30,
+        "color": "#5BA3F5",
+        "textAlign": "left"
+      },
+      "zIndex": 17,
+      "editable": true,
+      "optional": true
+    }
+  ],
+  "bannerArea": {
+    "y": 1580,
+    "height": 340
+  }
+}

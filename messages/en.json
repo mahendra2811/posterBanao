@@ -1,0 +1,510 @@
+{
+  "common": {
+    "appName": "AI Banner",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "done": "Done",
+    "search": "Search",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "skip": "Skip",
+    "getStarted": "Get Started",
+    "tryNowFree": "Try now — free",
+    "login": "Login",
+    "logout": "Logout",
+    "signInWithGoogle": "Sign in with Google",
+    "or": "or",
+    "continueWith": "Continue with",
+    "error": "Error",
+    "success": "Success",
+    "view": "View",
+    "share": "Share",
+    "download": "Download",
+    "upload": "Upload",
+    "filter": "Filter",
+    "sort": "Sort",
+    "refresh": "Refresh",
+    "tryAgain": "Try Again",
+    "goBack": "Go Back",
+    "continue": "Continue",
+    "confirm": "Confirm",
+    "and": "and"
+  },
+  "navigation": {
+    "home": "Home",
+    "templates": "Templates",
+    "create": "Create",
+    "profile": "Profile",
+    "settings": "Settings",
+    "createPoster": "Create Poster"
+  },
+
+  "auth": {
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "signInWith": "Sign in with {provider}",
+    "welcomeBack": "Welcome back",
+    "getStarted": "Get started for free",
+    "signInToDownload": "Please sign in to download templates",
+    "continueWithGoogle": "Continue with Google",
+    "signingIn": "Signing in...",
+    "signingOut": "Signing out..."
+  },
+  "dashboard": {
+    "goodMorning": "Good morning",
+    "goodAfternoon": "Good afternoon",
+    "goodEvening": "Good evening",
+    "user": "User",
+    "downloadsToday": "Downloads today",
+    "upcomingEvent": "Upcoming Event",
+    "createPosterFor": "Create poster for {event}",
+    "templatesAvailable": "{count} templates available",
+    "browseTemplates": "Browse Templates",
+    "recentlyUsed": "Recently Used",
+    "recentlyUsedSubtitle": "Your recent template downloads",
+    "noRecentTemplates": "No recent templates found",
+    "favorites": "Favorites",
+    "favoritesSubtitle": "Your saved templates",
+    "noFavorites": "No favorites yet",
+    "trending": "Trending",
+    "trendingSubtitle": "Popular templates this week",
+    "upcomingEvents": "Upcoming Events",
+    "upcomingEventsSubtitle": "Festival templates for the next 2 weeks",
+    "otherFestivals": "Other Festivals",
+    "otherFestivalsSubtitle": "Explore templates from other religions",
+    "hinduFestivals": "Hindu Festivals",
+    "muslimFestivals": "Muslim Festivals",
+    "sikhFestivals": "Sikh Festivals",
+    "christianFestivals": "Christian Festivals",
+    "jainFestivals": "Jain Festivals",
+    "buddhistFestivals": "Buddhist Festivals",
+    "goodMorning": "Good Morning",
+    "birthday": "Birthday",
+    "business": "Business",
+    "political": "Political",
+    "socialAwareness": "Social Awareness",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "daysLeft": "{days} days left"
+  },
+  "templates": {
+    "searchPlaceholder": "Search templates...",
+    "all": "All",
+    "political": "Political",
+    "business": "Business",
+    "daily": "Daily Greetings",
+    "birthday": "Birthday",
+    "national": "National Days",
+    "motivational": "Motivational",
+    "social": "Social",
+    "congratulations": "Congratulations",
+    "condolence": "Condolence",
+    "welcome": "Welcome",
+    "farewell": "Farewell",
+    "other": "Other",
+    "filters": "Filters",
+    "noResults": "No templates found",
+    "clearFilters": "Clear filters",
+    "downloading": "Downloading...",
+    "downloaded": "Downloaded"
+  },
+  "religions": {
+    "hindu": "Hindu",
+    "muslim": "Muslim",
+    "sikh": "Sikh",
+    "christian": "Christian",
+    "jain": "Jain",
+    "buddhist": "Buddhist",
+    "all": "All",
+    "hinduFestivals": "Hindu Festivals",
+    "muslimFestivals": "Muslim Festivals",
+    "sikhFestivals": "Sikh Festivals",
+    "christianFestivals": "Christian Festivals",
+    "jainFestivals": "Jain Festivals",
+    "buddhistFestivals": "Buddhist Festivals"
+  },
+  "editor": {
+    "person": "Person",
+    "company": "Company",
+    "name": "Name",
+    "designation": "Designation",
+    "companyName": "Company Name",
+    "changePhoto": "Change Photo",
+    "changeBanner": "Change Banner",
+    "bannerColor": "Banner Color",
+    "addTextLine": "Add Text Line",
+    "removeTextLine": "Remove Text Line",
+    "download": "Download",
+    "share": "Share",
+    "greetingText": "Greeting Text",
+    "customText": "Custom Text",
+    "autoMatch": "Auto Match",
+    "chooseDesign": "Choose Design",
+    "posterPreview": "Poster Preview",
+    "switchProfile": "Switch Profile",
+    "tapToEdit": "Tap to edit"
+  },
+  "filters": {
+    "filters": "Filters",
+    "clear": "Clear",
+    "sortBy": "Sort By",
+    "religion": "Religion",
+    "category": "Category",
+    "orientation": "Orientation",
+    "eventTiming": "Event Timing",
+    "allCategories": "All Categories",
+    "allOrientations": "All Orientations",
+    "allTimes": "All Times",
+    "upcomingEvents": "Upcoming Events",
+    "thisMonth": "This Month",
+    "anytime": "Anytime",
+    "vertical": "Vertical",
+    "horizontal": "Horizontal",
+    "square": "Square",
+    "sort": {
+      "sort_order": "Featured",
+      "download_count": "Most Downloaded",
+      "view_count": "Most Viewed",
+      "created_at": "Newest"
+    },
+    "religions": {
+      "all": "All Religions",
+      "hindu": "Hindu",
+      "muslim": "Muslim",
+      "sikh": "Sikh",
+      "christian": "Christian",
+      "jain": "Jain",
+      "buddhist": "Buddhist",
+      "universal": "Universal"
+    },
+    "categories": {
+      "hindu_festival": "Hindu Festivals",
+      "muslim_festival": "Muslim Festivals",
+      "sikh_festival": "Sikh Festivals",
+      "christian_festival": "Christian Festivals",
+      "good_morning": "Good Morning",
+      "birthday": "Birthday",
+      "business": "Business",
+      "political": "Political",
+      "social_awareness": "Social Awareness"
+    }
+  },
+
+  "categories": {
+    "all": "All",
+    "hindu_festivals": "Hindu",
+    "muslim_festivals": "Muslim",
+    "sikh_festivals": "Sikh",
+    "christian_festivals": "Christian",
+    "good_morning": "Good Morning",
+    "birthday": "Birthday",
+    "business": "Business",
+    "political": "Political",
+    "trending": "Trending",
+    "upcoming": "Upcoming"
+  },
+
+  "share": {
+    "title": "Share Your Poster",
+    "subtitle": "Share your creation with the world",
+    "templateNotFound": "Template not found",
+    "backToDashboard": "Back to Dashboard",
+    "success": {
+      "title": "Poster Downloaded!",
+      "subtitle": "Your poster is ready to share"
+    },
+    "quota": {
+      "remaining": "{count} free downloads remaining today",
+      "limitReached": "Daily download limit reached. Next downloads will have watermark."
+    },
+    "preview": {
+      "title": "Your Poster",
+      "generating": "Generating preview...",
+      "saveToDevice": "Save to Device"
+    },
+    "shareTitle": "Share Now",
+    "platforms": {
+      "whatsapp": "WhatsApp",
+      "whatsappDescription": "Share on WhatsApp",
+      "instagram": "Instagram",
+      "instagramDescription": "Post to Instagram",
+      "facebook": "Facebook",
+      "facebookDescription": "Share on Facebook",
+      "copy": "Copy Link",
+      "copyDescription": "Copy poster link",
+      "save": "Save Image",
+      "saveDescription": "Download to device"
+    },
+    "createAnother": "Create Another Poster",
+    "tips": {
+      "title": "Sharing Tips",
+      "whatsapp": "WhatsApp compresses images - save original for best quality",
+      "instagram": "Perfect for Instagram stories and posts",
+      "quality": "Use 'Save Image' for highest quality sharing"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "subtitle": "Manage your personal and company information",
+    "tabs": {
+      "person": "Personal",
+      "company": "Company"
+    },
+    "person": {
+      "photo": {
+        "title": "Profile Photo",
+        "subtitle": "Upload a photo to appear on your posters",
+        "upload": "Upload Photo",
+        "change": "Change Photo",
+        "remove": "Remove Photo",
+        "uploading": "Uploading...",
+        "removing": "Removing...",
+        "requirements": "JPEG, PNG or WebP. Max 5MB."
+      },
+      "details": {
+        "title": "Personal Details",
+        "subtitle": "This information will appear on your posters"
+      },
+      "fields": {
+        "name": "Full Name",
+        "designation": "Designation",
+        "phone": "Phone Number",
+        "city": "City",
+        "socialHandle": "Social Handle"
+      },
+      "placeholders": {
+        "name": "Enter your full name",
+        "designation": "e.g. Ward Member, Teacher",
+        "phone": "Enter your phone number",
+        "city": "Enter your city",
+        "socialHandle": "@username or handle"
+      },
+      "errors": {
+        "nameRequired": "Name is required"
+      },
+      "saving": "Saving...",
+      "save": "Save Changes"
+    },
+    "company": {
+      "logo": {
+        "title": "Company Logo",
+        "subtitle": "Upload your company or organization logo",
+        "upload": "Upload Logo",
+        "change": "Change Logo",
+        "remove": "Remove Logo",
+        "uploading": "Uploading...",
+        "removing": "Removing...",
+        "noLogo": "No Logo",
+        "requirements": "JPEG, PNG, WebP or SVG. Max 5MB."
+      },
+      "details": {
+        "title": "Company Details",
+        "subtitle": "Business information for your posters"
+      },
+      "fields": {
+        "companyName": "Company Name",
+        "phone": "Business Phone",
+        "city": "Business City"
+      },
+      "placeholders": {
+        "companyName": "Enter company name",
+        "phone": "Enter business phone",
+        "city": "Enter business city"
+      },
+      "tips": {
+        "companyProfile": "Company profiles are great for businesses, organizations, and political parties to add branding to their posters."
+      },
+      "saving": "Saving...",
+      "save": "Save Changes"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your app preferences and account",
+    "sections": {
+      "preferences": "Preferences",
+      "content": "Content & Data",
+      "support": "Support",
+      "account": "Account"
+    },
+    "language": {
+      "title": "Language",
+      "subtitle": "App display language"
+    },
+    "theme": {
+      "title": "Appearance",
+      "subtitle": "Light, dark, or system theme",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System",
+      "descriptions": {
+        "light": "Light theme",
+        "dark": "Dark theme",
+        "system": "Follow system setting"
+      }
+    },
+    "religion": {
+      "title": "Religion Preference",
+      "subtitle": "Personalize your template feed",
+      "changeInfo": "This affects which templates are shown prominently in your feed.",
+      "options": {
+        "all": "All Religions",
+        "hindu": "Hindu",
+        "muslim": "Muslim",
+        "sikh": "Sikh",
+        "christian": "Christian",
+        "jain": "Jain",
+        "buddhist": "Buddhist"
+      },
+      "descriptions": {
+        "all": "See all festivals and events",
+        "hindu": "Hindu festivals and events",
+        "muslim": "Islamic festivals and events",
+        "sikh": "Sikh festivals and events",
+        "christian": "Christian festivals and events",
+        "jain": "Jain festivals and events",
+        "buddhist": "Buddhist festivals and events"
+      }
+    },
+    "downloads": {
+      "title": "Download History",
+      "subtitle": "View your downloaded templates"
+    },
+    "favorites": {
+      "title": "Favorites",
+      "subtitle": "Manage your saved templates"
+    },
+    "about": {
+      "title": "About",
+      "subtitle": "App version and information"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "subtitle": "How we handle your data"
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "subtitle": "Terms and conditions"
+    },
+    "signOut": {
+      "title": "Sign Out",
+      "subtitle": "Sign out of your account",
+      "action": "Sign Out"
+    },
+    "deleteAccount": {
+      "title": "Delete Account",
+      "subtitle": "Permanently delete your account and data",
+      "action": "Delete",
+      "modal": {
+        "title": "Delete Account",
+        "subtitle": "This action cannot be undone",
+        "warning": {
+          "title": "This will permanently delete:",
+          "data": "All your personal data and profiles",
+          "downloads": "Your download history and favorites",
+          "favorites": "All saved templates",
+          "irreversible": "This action cannot be reversed"
+        },
+        "confirmation": "Type {text} to confirm deletion:",
+        "confirmLabel": "Type DELETE to confirm",
+        "cancel": "Cancel",
+        "delete": "Delete Account",
+        "deleting": "Deleting..."
+      }
+    },
+    "appInfo": {
+      "tagline": "Create stunning event posters in 30 seconds"
+    }
+  },
+  "onboarding": {
+    "step1Title": "Choose Language",
+    "step1Subtitle": "Select your preferred language",
+    "step2Title": "Select Religion",
+    "step2Subtitle": "We'll show you relevant festival templates",
+    "step3Title": "Profile Type",
+    "step3Subtitle": "Choose how you'll use AI Banner",
+    "step4Title": "Fill Details",
+    "step4Subtitle": "Add your information for posters",
+    "person": "Person",
+    "personDesc": "For politicians, social workers, individuals",
+    "company": "Company",
+    "companyDesc": "For businesses, shops, firms",
+    "noPreference": "No preference",
+    "canChangeLater": "You can change this later",
+    "welcome": "Welcome to AI Banner",
+    "letsSetup": "Let's set up your profile",
+    "almostDone": "Almost done!",
+    "allSet": "You're all set!"
+  },
+  "downloads": {
+    "quota": {
+      "dailyLimit": "Daily limit: {limit} downloads",
+      "remaining": "{count} downloads remaining",
+      "unlimited": "Unlimited downloads",
+      "resetTime": "Resets in {hours}h {minutes}m"
+    },
+    "watermark": {
+      "info": "Downloads now include watermark",
+      "nextDownload": "Next download will have watermark"
+    }
+  },
+  "errors": {
+    "generic": "Something went wrong",
+    "network": "Network error - please check your connection",
+    "notFound": "The requested item was not found",
+    "unauthorized": "Please sign in to continue",
+    "forbidden": "You don't have permission to do this",
+    "validation": "Please check your input and try again",
+    "quota": "You've reached your daily download limit",
+    "fileSize": "File size is too large",
+    "fileType": "File type not supported",
+    "upload": "Failed to upload file",
+    "tryAgain": "Please try again"
+  },
+
+  "success": {
+    "saved": "Saved successfully",
+    "uploaded": "Uploaded successfully",
+    "downloaded": "Downloaded successfully",
+    "shared": "Shared successfully",
+    "deleted": "Deleted successfully",
+    "updated": "Updated successfully"
+  },
+  "landing": {
+    "heroTitle": "Create stunning posters",
+    "heroAccent": "in 30 seconds",
+    "heroSubtitle": "Festival greetings, political posters, business promotions. Free.",
+    "stat1": "30s",
+    "stat1Label": "poster creation",
+    "stat2": "200+",
+    "stat2Label": "templates",
+    "stat3": "Free",
+    "stat3Label": "no watermark",
+    "browseBelow": "Browse templates below — no login needed",
+    "interactiveDemo": "Try the interactive demo",
+    "loginToDownload": "Sign in to download",
+    "features": "Features",
+    "howItWorks": "How it works",
+    "step1": "Choose Template",
+    "step1Desc": "Pick from 200+ festival and event templates",
+    "step2": "Customize",
+    "step2Desc": "Add your photo, name, and greeting text",
+    "step3": "Download & Share",
+    "step3Desc": "Get your poster instantly and share on WhatsApp"
+  },
+  "bannerThemes": {
+    "golden": "Golden",
+    "blue": "Blue",
+    "red": "Red",
+    "green": "Green",
+    "white": "White",
+    "dark": "Dark",
+    "orange": "Orange",
+    "pink": "Pink",
+    "autoMatch": "Auto Match"
+  }
+}

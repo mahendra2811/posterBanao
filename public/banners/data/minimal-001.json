@@ -1,0 +1,35 @@
+{
+  "id": "minimal-001",
+  "slug": "minimal-001",
+  "name": "Minimal",
+  "height_percent": 10,
+  "description": "Simple name only, centered layout",
+  "thumbnail_url": "/banners/images/minimal-001-thumb.jpg",
+  "design_json": {
+    "type": "minimal",
+    "layout": {
+      "type": "centered",
+      "padding": 20
+    },
+    "elements": [
+      {
+        "id": "name",
+        "type": "text",
+        "source": "{{profile.name}}",
+        "position": { "x": "center", "y": "center" },
+        "style": {
+          "fontSize": 28,
+          "fontWeight": "600",
+          "color": "white",
+          "textAlign": "center",
+          "fontFamily": "Inter"
+        }
+      }
+    ],
+    "background": {
+      "type": "gradient",
+      "gradient": "{{theme.gradient}}",
+      "opacity": 0.9
+    }
+  }
+}

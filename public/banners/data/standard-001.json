@@ -1,0 +1,64 @@
+{
+  "id": "standard-001",
+  "slug": "standard-001",
+  "name": "Standard",
+  "height_percent": 20,
+  "description": "Photo left, name and designation right",
+  "thumbnail_url": "/banners/images/standard-001-thumb.jpg",
+  "design_json": {
+    "type": "standard",
+    "layout": {
+      "type": "horizontal",
+      "padding": 20,
+      "gap": 20
+    },
+    "elements": [
+      {
+        "id": "photo",
+        "type": "image",
+        "source": "{{profile.photo}}",
+        "position": { "x": 30, "y": "center" },
+        "size": { "width": 100, "height": 100 },
+        "style": {
+          "borderRadius": "50%",
+          "border": "3px solid white"
+        },
+        "fallback": {
+          "type": "avatar",
+          "initials": "{{profile.initials}}",
+          "backgroundColor": "rgba(255,255,255,0.2)"
+        }
+      },
+      {
+        "id": "name",
+        "type": "text",
+        "source": "{{profile.name}}",
+        "position": { "x": 160, "y": "center-10" },
+        "style": {
+          "fontSize": 32,
+          "fontWeight": "600",
+          "color": "white",
+          "fontFamily": "Inter"
+        }
+      },
+      {
+        "id": "designation",
+        "type": "text",
+        "source": "{{profile.designation}}",
+        "position": { "x": 160, "y": "center+25" },
+        "style": {
+          "fontSize": 24,
+          "fontWeight": "400",
+          "color": "rgba(255,255,255,0.8)",
+          "fontFamily": "Inter"
+        },
+        "optional": true
+      }
+    ],
+    "background": {
+      "type": "gradient",
+      "gradient": "{{theme.gradient}}",
+      "opacity": 0.85
+    }
+  }
+}
